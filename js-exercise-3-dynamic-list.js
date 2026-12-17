@@ -1,36 +1,34 @@
-/* 
-3. Dynamic List 
+const itemInput = document.getElementById('itemInput');
+const addBtn = document.getElementById('addBtn');
+const itemList = document.getElementById('itemList');
 
-Objective: Work with creating, deleting, and manipulating DOM elements.
+function addItem() {
+  const text = itemInput.value.trim();
+  if (text === '') return;
 
-Exercise:
-Create a page with:
+  const li = document.createElement('li');
+  li.classList.add('list-item');
+  li.textContent = text;
 
-a text input
-a button ("Add")
-an empty list
-Behavior:
-When the user types something and clicks Add, it should appear as a new list item
-Each item must have a delete button to remove it
-*/
+  const deleteBtn = document.createElement('button');
+  deleteBtn.textContent = 'Remove';
+  deleteBtn.classList.add('btn-delete');
 
-const input = document.getElementById("inputText");
-const button = document.getElementById("addBtn");
-const list = document.getElementById("list");
-
-button.addEventListener("click", function () {
-  const li = document.createElement("li");
-  li.textContent = input.value;
-
-  const deleteBtn = document.createElement("button");
-  deleteBtn.textContent = "Delete";
-
-  deleteBtn.addEventListener("click", function () {
+  deleteBtn.addEventListener('click', () => {
     li.remove();
   });
 
   li.appendChild(deleteBtn);
-  list.appendChild(li);
+  itemList.appendChild(li);
 
-  input.value = "";
+  itemInput.value = '';
+  itemInput.focus();
+}
+
+addBtn.addEventListener('click', addItem);
+
+itemInput.addEventListener('keydown', (event) => {
+  if (event.key === 'Enter') {
+    addItem();
+  }
 });

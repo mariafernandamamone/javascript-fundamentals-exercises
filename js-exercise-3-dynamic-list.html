@@ -1,18 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Dynamic List</title>
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>3. Dynamic List</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
+</head>
+<body>
 
-    <h1>Dynamic List</h1>
+  <header class="main-header">
+    <h1>3. Dynamic List</h1>
+    <p>Type an item, click Add to include it in the list, and use Remove to delete it.</p>
+  </header>
 
-    <input type="text" id="inputText" placeholder="Write something">
-    <button id="addBtn">Add</button>
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-    <ul id="list"></ul>
+    <section class="exercise-card">
+      <div class="input-group">
+        <input id="itemInput" type="text" class="text-input" placeholder="Write an item...">
+        <button id="addBtn" type="button" class="btn-primary">Add</button>
+      </div>
 
-    <script src="js_Exercise_3_Dynamic_List.js"></script>
-  </body>
+      <ul id="itemList" class="dynamic-list"></ul>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-3-dynamic-list.js"></script>
+</body>
 </html>
