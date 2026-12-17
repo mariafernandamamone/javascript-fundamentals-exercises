@@ -26,7 +26,7 @@ A collection of 9 interactive mini-projects built with Vanilla JavaScript (ES6+)
 ## Tech Stack & Architecture
 
 - **HTML5** (Multi-page structure)
-- **Sass / SCSS** (7-1 architecture with `@use` and `@forward`)
+- **Sass / SCSS** (Modular partials with `@use`)
 - **Vanilla JavaScript (ES6+)**
 - **Vite** (Build tool and dev server)
 - **BEM** (Block Element Modifier naming convention)
@@ -45,24 +45,22 @@ javascript-fundamentals-exercises/
 ├── js-exercise-7-password-generator.html
 ├── js-exercise-8-word-character-counter.html
 ├── js-exercise-9-todo-list-localstorage.html
-├── src/
-│   ├── js/
-│   │   ├── js-exercise-1-background-color-changer.js
-│   │   ├── js-exercise-2-click-counter.js
-│   │   ├── js-exercise-3-dynamic-list.js
-│   │   ├── js-exercise-4-real-time-search-filter.js
-│   │   ├── js-exercise-5-simple-calculator.js
-│   │   ├── js-exercise-6-timer.js
-│   │   ├── js-exercise-7-password-generator.js
-│   │   ├── js-exercise-8-word-character-counter.js
-│   │   └── js-exercise-9-todo-list-localstorage.js
-│   └── scss/
-│       ├── abstracts/
-│       ├── base/
-│       ├── components/
-│       ├── layout/
-│       ├── pages/
-│       └── main.scss
+├── js-exercise-1-background-color-changer.js
+├── js-exercise-2-click-counter.js
+├── js-exercise-3-dynamic-list.js
+├── js-exercise-4-real-time-search-filter.js
+├── js-exercise-5-simple-calculator.js
+├── js-exercise-6-timer.js
+├── js-exercise-7-password-generator.js
+├── js-exercise-8-word-character-counter.js
+├── js-exercise-9-todo-list-localstorage.js
+├── scss/
+│   ├── _variables.scss
+│   ├── _layout.scss
+│   ├── _landing.scss
+│   ├── _exercises.scss
+│   └── main.scss
+├── mi-favicon.svg
 ├── vite.config.js
 └── package.json
 ```

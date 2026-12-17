@@ -1,24 +1,92 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Exercises JavaScript</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>JavaScript Fundamentals Exercises</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 <body>
 
-  <h1>Exercises de JavaScript</h1>
+  <header class="main-header">
+    <h1>JavaScript Fundamentals Exercises</h1>
+    <p>A collection of 9 interactive mini-projects built with Vanilla JavaScript to practice DOM manipulation, events, timers, form validation, and localStorage.</p>
+  </header>
 
-  <ul>
-    <li><a href="js_Exercise_1_Background_Color_Changer.html">1. Background Color Changer</a></li>
-    <li><a href="js_Exercise_2_Click_Counter.html">2. Click Counter</a></li>
-    <li><a href="js_Exercise_3_Dynamic_List.html">3. Dynamic List</a></li>
-    <li><a href="js_Exercise_4_Real_Time_Search_Filter.html">4. Real Time Search Filter</a></li>
-    <li><a href="js_Exercise_5_calculadora.html">5. Calculadora</a></li>
-    <li><a href="js_Exercise_6_temporizador.html">6. Temporizador</a></li>
-    <li><a href="js_Exercise_7_generador_passwords.html">7. Generador de Contraseñas</a></li>
-    <li><a href="js_Exercise_8_contador_texto.html">8. Contador de Texto</a></li>
-    <li><a href="js_Exercise_9_todo_list_localstorage.html">9. Lista de Tareas</a></li>
-  </ul>
+  <main class="main-container">
+    <ul class="exercises-grid">
+      <li class="card">
+        <a href="./js-exercise-1-background-color-changer.html">
+          <h2 class="card__title">1. Background Color Changer</h2>
+          <p class="card__description">Changes the page background to a randomly generated color on click.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-2-click-counter.html">
+          <h2 class="card__title">2. Click Counter</h2>
+          <p class="card__description">Tracks and updates the total number of button clicks in real time.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-3-dynamic-list.html">
+          <h2 class="card__title">3. Dynamic List</h2>
+          <p class="card__description">Adds new items to a list and provides a remove button for each element.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-4-real-time-search-filter.html">
+          <h2 class="card__title">4. Real-Time Search Filter</h2>
+          <p class="card__description">Filters a predefined list dynamically as the user types.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-5-simple-calculator.html">
+          <h2 class="card__title">5. Simple Calculator</h2>
+          <p class="card__description">Performs basic arithmetic operations with input and division-by-zero validation.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-6-timer.html">
+          <h2 class="card__title">6. Timer</h2>
+          <p class="card__description">Tracks hours, minutes, and seconds with Start, Pause, and Reset controls.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-7-password-generator.html">
+          <h2 class="card__title">7. Random Password Generator</h2>
+          <p class="card__description">Generates random passwords using letters, numbers, and symbols (min. length 4).</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-8-word-character-counter.html">
+          <h2 class="card__title">8. Word &amp; Character Counter</h2>
+          <p class="card__description">Counts words and characters (excluding spaces and line breaks) in real time.</p>
+        </a>
+      </li>
+
+      <li class="card">
+        <a href="./js-exercise-9-todo-list-localstorage.html">
+          <h2 class="card__title">9. To-Do List with LocalStorage</h2>
+          <p class="card__description">Manages tasks with checkboxes, persistent storage, and a clear completed button.</p>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="./favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
 
 </body>
 </html>
