@@ -2,22 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Search Filter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <title>4. Real-Time Search Filter</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 <body>
 
-  <h1>Search Filter</h1>
+  <header class="main-header">
+    <h1>4. Real-Time Search Filter</h1>
+    <p>Type in the search box to filter the list in real time.</p>
+  </header>
 
-  <input type="text" id="searchInput" placeholder="Search...">
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-  <ul id="list">
-    <li>Dog</li>
-    <li>Cat</li>
-    <li>Fish</li>
-    <li>Bird</li>
-    <li>Horse</li>
-  </ul>
+    <section class="exercise-card">
+      <div class="input-group">
+        <input id="searchInput" type="text" class="text-input" placeholder="Search items...">
+      </div>
 
-  <script src="js_Exercise_4_Real_Time_Search_Filter.js"></script>
+      <ul id="searchList" class="dynamic-list"></ul>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="./favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-4-real-time-search-filter.js"></script>
 </body>
 </html>

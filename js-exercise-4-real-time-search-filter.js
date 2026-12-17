@@ -1,35 +1,33 @@
-/*
-Real-Time Search Filter
+const searchInput = document.getElementById("searchInput");
+const searchList = document.getElementById("searchList");
 
-Objective: Practice interaction between DOM events and JavaScript logic.
+const list = ['Dog', 'Cat', 'Fish', 'Bird', 'Rabbit', 'Turtle'];
 
-Exercise:
-Create a page with:
+function renderList(items) {
+  searchList.innerHTML = '';
 
-a text input
-a predefined list of items
-Behavior:
-While the user types, the list updates in real time
-Only items that contain the typed text remain visible
+  if (items.length === 0) {
+    const li = document.createElement('li');
+    li.textContent = 'No results found';
+    li.classList.add('list-item', 'no-results');
+    searchList.appendChild(li);
+    return;
+  }
 
-Example:
-["Dog", "Cat", "Fish"]
-User types "Ca" → only "Cat" remains
-*/
-
-const input = document.getElementById("searchInput");
-const items = document.querySelectorAll("#list li");
-
-input.addEventListener("input", function () {
-  const search = input.value.toLowerCase();
-
-  items.forEach(function (item) {
-    const text = item.textContent.toLowerCase();
-
-    if (text.includes(search)) {
-      item.style.display = "list-item";
-    } else {
-      item.style.display = "none";
-    }
+  items.forEach(item => {
+    const li = document.createElement('li');
+    li.classList.add('list-item');
+    li.textContent = item;
+    searchList.appendChild(li);
   });
-});
+}
+
+function filterItems() {
+  const query = searchInput.value.trim().toLowerCase();
+  const filtered = list.filter(item => item.toLowerCase().includes(query));
+  renderList(filtered);
+}
+
+renderList(list);
+
+searchInput.addEventListener('input', filterItems);

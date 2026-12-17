@@ -1,5 +1,7 @@
 @use 'variables' as *;
 
+// Shared base styles for exercises 1 to 4
+
 .exercise-card {
   background-color: $card-bg;
   border-radius: $radius;
