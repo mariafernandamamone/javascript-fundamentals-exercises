@@ -1,16 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Click Counter</title>
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>2. Click Counter</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
+</head>
+<body>
 
-    <h1>Click Counter</h1>
+  <header class="main-header">
+    <h1>2. Click Counter</h1>
+    <p>Click the button below to count the total number of clicks.</p>
+  </header>
 
-    <button id="countBtn">Count clicks</button>
-    <p id="counterText">Clicks: 0</p>
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-    <script src="js_Exercise_2_Click_Counter.js"></script>
-  </body>
+    <section class="exercise-card">
+      <p id="clickCount" class="color-display">Clicks: 0</p>
+      <br>
+      <button id="countBtn" type="button" class="btn-primary">Count Clicks</button>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-2-click-counter.js"></script>
+</body>
 </html>

@@ -1,13 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <title>Background Color Changer</title>
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>1. Background Color Changer</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
+</head>
+<body>
 
-    <button id="changeColorBtn">Change Background Color</button>
+  <header class="main-header">
+    <h1>1. Background Color Changer</h1>
+    <p>Click the button below to change the page background to a random color.</p>
+  </header>
 
-    <script src="js_Exercise_1_Background_Color_Changer.js"></script>
-  </body>
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
+
+    <section class="exercise-card">
+      <p>Current color:</p>
+      <div id="colorCode" class="color-display">#f7f5fb</div>
+      <br>
+      <button id="changeColorBtn" type="button" class="btn-primary">Change Color</button>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-1-background-color-changer.js"></script>
+</body>
 </html>

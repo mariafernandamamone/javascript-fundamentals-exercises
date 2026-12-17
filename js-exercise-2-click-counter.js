@@ -1,16 +1,9 @@
-/* Click Counter
+const clickCount = document.getElementById("clickCount");
+const countBtn = document.getElementById("countBtn");
 
-Objective: Practice event handling and updating DOM content.
+let clicks = 0;
 
-Exercise:
-Create a page with a button that says "Count clicks" and a text that initially shows "Clicks: 0". Each time the button is clicked, the text should update to show the total number of clicks. */
-
-const button = document.getElementById("countBtn");
-const counterText = document.getElementById("counterText");
-
-let count = 0;
-
-button.addEventListener("click", function () {
-  count++;
-  counterText.textContent = `Clicks: ${count}`;
+countBtn.addEventListener("click", () => {
+  clicks++;
+  clickCount.textContent = `Clicks: ${clicks}`;
 });
