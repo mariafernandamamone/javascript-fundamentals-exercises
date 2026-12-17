@@ -1,21 +1,48 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Calculadora</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>5. Simple Calculator</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 <body>
 
-  <h1>Calculadora</h1>
+  <header class="main-header">
+    <h1>5. Simple Calculator</h1>
+    <p>Enter two numbers and choose an operation to see the result.</p>
+  </header>
 
-  <input type="number" id="num1">
-  <input type="number" id="num2">
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-  <button id="sumar">Sumar</button>
-  <button id="restar">Restar</button>
+    <section class="exercise-card">
+      <div class="calculator">
+        <div class="calculator__inputs">
+          <input id="num1" type="number" class="text-input" placeholder="First number">
+          <input id="num2" type="number" class="text-input" placeholder="Second number">
+        </div>
 
-  <p id="resultado"></p>
+        <div class="calculator__buttons">
+          <button id="addBtn" type="button" class="btn-primary">Add</button>
+          <button id="subtractBtn" type="button" class="btn-primary">Subtract</button>
+          <button id="multiplyBtn" type="button" class="btn-primary">Multiply</button>
+          <button id="divideBtn" type="button" class="btn-primary">Divide</button>
+        </div>
 
-  <script src="js_Exercise5_calculadora.js"></script>
+        <div id="resultDisplay" class="calculator__result">Result will appear here</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-5-simple-calculator.js"></script>
 </body>
 </html>
