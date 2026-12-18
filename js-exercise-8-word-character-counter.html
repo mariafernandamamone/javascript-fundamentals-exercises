@@ -1,18 +1,41 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Contador de Texto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>8. Word &amp; Character Counter</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 <body>
 
-  <h1>Contador de Texto</h1>
+  <header class="main-header">
+    <h1>8. Word &amp; Character Counter</h1>
+    <p>Type or paste a paragraph below to count words and characters in real time.</p>
+  </header>
 
-  <textarea id="texto"></textarea>
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-  <p>Palabras: <span id="palabras">0</span></p>
-  <p>Caracteres: <span id="caracteres">0</span></p>
+    <section class="exercise-card">
+      <div class="word-counter">
+        <textarea id="textInput" class="word-counter__textarea" placeholder="Write your paragraph here..."></textarea>
 
-  <script src="js_Exercise8_contador_texto.js"></script>
+        <div class="word-counter__stats">
+          <span id="wordCount" class="word-counter__badge">Words: 0</span>
+          <span id="charCount" class="word-counter__badge">Characters: 0</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-8-word-character-counter.js"></script>
 </body>
 </html>
