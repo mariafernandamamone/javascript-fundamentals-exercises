@@ -1,19 +1,42 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Temporizador</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>6. Timer</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 <body>
 
-  <h1>Temporizador</h1>
+  <header class="main-header">
+    <h1>6. Timer</h1>
+    <p>Use the controls below to start, pause, or reset the timer.</p>
+  </header>
 
-  <p id="tiempo">0</p>
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-  <button id="iniciar">Iniciar</button>
-  <button id="pausar">Pausar</button>
-  <button id="reiniciar">Reiniciar</button>
+    <section class="exercise-card">
+      <div class="timer">
+        <div id="timerDisplay" class="timer__display">00:00:00</div>
 
-  <script src="js_Exercise6_temporizador.js"></script>
+        <div class="timer__controls">
+          <button id="startBtn" type="button" class="btn-primary">Start</button>
+          <button id="pauseBtn" type="button" class="btn-primary timer__btn--secondary">Pause</button>
+          <button id="resetBtn" type="button" class="btn-primary timer__btn--secondary">Reset</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-6-timer.js"></script>
 </body>
 </html>
