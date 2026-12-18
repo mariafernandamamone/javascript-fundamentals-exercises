@@ -1,18 +1,45 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>To-Do List</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>9. To-Do List with LocalStorage</title>
+  <link rel="stylesheet" href="./src/scss/main.scss">
 </head>
 <body>
 
-  <h1>Lista de Tareas</h1>
+  <header class="main-header">
+    <h1>9. To-Do List with LocalStorage</h1>
+    <p>Add tasks, check them off as completed, and your list will be saved automatically.</p>
+  </header>
 
-  <input type="text" id="tarea">
-  <button id="agregar">Agregar</button>
+  <main class="main-container">
+    <a href="./index.html" class="back-link">← Back to Menu</a>
 
-  <ul id="lista"></ul>
+    <section class="exercise-card">
+      <div class="todo">
+        <div class="input-group">
+          <input id="taskInput" type="text" class="text-input" placeholder="Write a new task...">
+          <button id="addTaskBtn" type="button" class="btn-primary">Add</button>
+        </div>
 
-  <script src="js_Exercise9_todo_list_localstorage.js"></script>
+        <ul id="taskList" class="dynamic-list"></ul>
+
+        <div class="todo__footer">
+          <button id="clearCompletedBtn" type="button" class="btn-delete">Clear Completed</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <img src="favicon.svg" alt="Logo Fer Mamone" class="footer-logo">
+      <p>Developed with 💜 by <span>Maria Fernanda Mamone</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js-exercise-9-todo-list-localstorage.js"></script>
 </body>
 </html>

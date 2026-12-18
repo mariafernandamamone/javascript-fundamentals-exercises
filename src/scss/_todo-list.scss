@@ -1,0 +1,41 @@
+@use 'variables' as *;
+
+.todo {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    background-color: $bg-color;
+    border: 1px solid $border-color;
+    border-radius: $radius;
+    color: $text-dark;
+  }
+
+  &__checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: $primary-violet;
+    cursor: pointer;
+  }
+
+  &__text {
+    flex: 1;
+    text-align: left;
+
+    &--completed {
+      text-decoration: line-through;
+      color: $text-muted;
+    }
+  }
+
+  &__footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 0.5rem;
+  }
+}
